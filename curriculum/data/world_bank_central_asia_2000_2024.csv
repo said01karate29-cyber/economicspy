@@ -1,0 +1,876 @@
+country_code,country,indicator_code,indicator,year,value
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2000,0.368863297858754
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2001,0.383878450645308
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2002,0.451556685268236
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2003,0.136856101332743
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2004,0.132966722215831
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2005,0.108574815738916
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2006,0.103192446831978
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2007,0.136377234008485
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2008,0.0941014656535349
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2009,0.171887472539219
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2010,0.152354119782252
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2011,0.0932936660895134
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2012,0.136051344243071
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2013,0.144275547930533
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2014,0.181279445291607
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2015,0.15959228908192
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2016,0.27984417174788
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2017,0.33597213131325
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2018,0.344618856879696
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2019,0.278573150811193
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2020,0.218836862121885
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2021,0.157213071084416
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2022,0.213219830288597
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2023,0.115996073438374
+KAZ,Kazakhstan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2024,0.08260553410117
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2000,13.1808905865731
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2001,8.35413777161341
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2002,5.8369245210564
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2003,6.43821810118943
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2004,6.88205438981896
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2005,7.57999929125764
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2006,8.72169386091729
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2007,10.8468362075558
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2008,17.139899777207
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2009,7.31607858288576
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2010,7.40046356341407
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2011,8.45290466176792
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2012,5.19568369035063
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2013,5.9428387164841
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2014,6.84944977003367
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2015,6.67828585615228
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2016,14.3610942386247
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2017,7.44266321306793
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2018,6.16366247577757
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2019,5.33356098916675
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2020,6.80371915011852
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2021,7.96011920034767
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2022,14.9948211297904
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2023,14.5222753412318
+KAZ,Kazakhstan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2024,8.67566095952575
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2000,56.6024267995373
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2001,45.8950186109102
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2002,46.9906407561754
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2003,48.4170220946326
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2004,52.5004104250221
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2005,53.194358254068
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2006,50.9752978421833
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2007,49.3128208903582
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2008,57.1463849391331
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2009,41.8384224460915
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2010,44.2441794984735
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2011,46.4646627947552
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2012,44.1096630384291
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2013,38.6170377152797
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2014,39.3417580907293
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2015,28.5167080072354
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2016,31.8438886422836
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2017,32.3977529369879
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2018,37.6252184252873
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2019,36.4389870990994
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2020,30.5289067989681
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2021,33.6448621241624
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2022,41.5690089041544
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2023,34.650577449538
+KAZ,Kazakhstan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2024,31.1970414723629
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2000,9.80000000214156
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2001,13.4999999984358
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2002,9.79999999960842
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2003,9.30000000033759
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2004,9.60000000136854
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2005,9.69999999922682
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2006,10.7
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2007,8.89999999999405
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2008,3.30000000021091
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2009,1.19999999942873
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2010,7.30000000329814
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2011,7.40000000144188
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2012,4.79999999528297
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2013,5.99999999671084
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2014,4.20000000566705
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2015,1.20000000053288
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2016,1.09999999910173
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2017,4.10000000257358
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2018,4.09999999309841
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,4.50000000091883
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,-2.49999999628
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,4.29999999729456
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,3.19999999970734
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,5.09999999973641
+KAZ,Kazakhstan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,4.99999999996936
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2000,1180.0444563226
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2001,1422.27331810957
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2002,1573.55219932325
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2003,1958.02050246511
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2004,2722.47407755402
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2005,3577.35804001782
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2006,5030.13494711519
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2007,6449.43931096532
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2008,8123.54705891736
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2009,6938.01175663001
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2010,8793.07589980782
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2011,11287.1464926039
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2012,12018.7966527993
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2013,13478.459627612
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2014,12427.7094576939
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2015,10196.1226255982
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2016,7475.56688689424
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2017,8943.08416791984
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2018,9472.48527327758
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2019,9457.12614657136
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2020,8781.50797787648
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2021,9983.60103576902
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2022,11255.3396437881
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2023,12879.4275257974
+KAZ,Kazakhstan,NY.GDP.PCAP.CD,GDP per capita (current US$),2024,14154.6324958076
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2000,12.75
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2001,10.43
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2002,9.33
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2003,8.78
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2004,8.4
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2005,8.13
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2006,7.79
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2007,7.26
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2008,6.63
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2009,6.55
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2010,5.77
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2011,5.39
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2012,5.29
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2013,5.2
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2014,5.06
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2015,4.93
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2016,4.96
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2017,4.9
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2018,4.85
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2019,4.8
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2020,4.89
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2021,5.568
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2022,4.86
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2023,4.835
+KAZ,Kazakhstan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2024,4.833
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2000,15501103
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2001,15575550
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2002,15656677
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2003,15747380
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2004,15850159
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2005,15968117
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2006,16103716
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2007,16257214
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2008,16426525
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2009,16619846
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2010,16836810
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2011,17066002
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2012,17306106
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2013,17556502
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2014,17816285
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2015,18084169
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2016,18363600
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2017,18651931
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2018,18932727
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2019,19209555
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2020,19482117
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2021,19743603
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2022,20034609
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2023,20330104
+KAZ,Kazakhstan,SP.POP.TOTL,"Population, total",2024,20592571
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2000,0.163812064068962
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2001,0.297284121287703
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2002,1.88667073714928
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2003,3.66479861905155
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2004,8.09652452257376
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2005,12.7324731237381
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2006,16.6917334209106
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2007,18.513914681679
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2008,23.7992695009347
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2009,20.9371247573683
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2010,26.4100938758912
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2011,27.5695150811653
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2012,30.7544325527209
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2013,31.0564092290657
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2014,30.0320907271748
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2015,25.2718946040713
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2016,29.2760903334236
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2017,32.2705172692664
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2018,32.5055687336898
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2019,28.7859049850986
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2020,31.8069826721848
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2021,32.5635356064056
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2022,26.9192445438421
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2023,18.8591995144866
+KGZ,Kyrgyz Republic,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2024,17.6042447290407
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2000,18.7007342838023
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2001,6.91967989423039
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2002,2.13420986310243
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2003,2.97461295184355
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2004,4.1106508472338
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2005,4.3386739184431
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2006,5.55212333162542
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2007,10.2301032660484
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2008,24.5201024234101
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2009,6.83656248105368
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2010,7.96772225579683
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2011,16.6363262731495
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2012,2.76844236540956
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2013,6.61375202358081
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2014,7.5342472977589
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2015,6.50331838993383
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2016,0.388838296895799
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2017,3.17530986379939
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2018,1.54266145238435
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2019,1.13362257718803
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2020,6.32542296338077
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2021,11.9050398185146
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2022,13.9229093174175
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2023,10.7532770416742
+KGZ,Kyrgyz Republic,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2024,4.99760701207323
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2000,41.8478618433635
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2001,36.7245731455602
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2002,39.5813541240971
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2003,38.6811237203624
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2004,42.5559110849204
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2005,38.3055564365228
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2006,41.7206136022728
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2007,52.9129788573035
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2008,53.5489560986404
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2009,54.6983469575282
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2010,51.5543226756177
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2011,54.5384771657381
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2012,44.4042009680122
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2013,42.250153956658
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2014,37.4486515894922
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2015,35.1896004872594
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2016,35.8254088751692
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2017,34.2528413648354
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2018,31.6017300051143
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2019,33.4764696600324
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2020,29.5818778074207
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2021,35.8055898779632
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2022,46.3372718307792
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2023,36.8882232535821
+KGZ,Kyrgyz Republic,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2024,46.7710472091149
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2000,5.44333663288322
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2001,5.32162141190466
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2002,-0.0173246130360667
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2003,7.03029319731168
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2004,7.02681242497607
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2005,-0.175515404044219
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2006,3.10289874199981
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2007,8.54287477507607
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2008,8.40161604861429
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2009,2.88629457537731
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2010,-0.471566596791618
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2011,5.95627429693504
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2012,-0.0881501998439376
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2013,10.9154694528045
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2014,4.02403863083252
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2015,3.87582544512439
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2016,4.33585592190116
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2017,4.73993722377884
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2018,3.75791013557165
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,4.60062565707598
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,-7.14897757727955
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,5.50700762671923
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,8.96750520041391
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,9.0132928339342
+KGZ,Kyrgyz Republic,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,11.5397119440779
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2000,279.621738464365
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2001,308.41129550148
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2002,321.726775366804
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2003,380.505828812441
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2004,433.233873286
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2005,476.548193640077
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2006,543.113512472219
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2007,721.771577544361
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2008,966.388569370494
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2009,870.198894546917
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2010,876.954476440354
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2011,1117.40174350185
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2012,1168.62244675446
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2013,1269.66303464348
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2014,1264.52668823891
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2015,1105.65193844261
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2016,1103.27489428412
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2017,1221.39046807082
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2018,1283.5203037417
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2019,1421.99927504102
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2020,1229.51766602907
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2021,1349.99730650542
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2022,1739.72018344174
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2023,2138.22210211478
+KGZ,Kyrgyz Republic,NY.GDP.PCAP.CD,GDP per capita (current US$),2024,2514.81066933171
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2000,2.143
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2001,2.273
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2002,2.416
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2003,2.548
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2004,2.68
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2005,2.816
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2006,2.962
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2007,3.094
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2008,3.207
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2009,3.343
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2010,3.503
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2011,3.644
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2012,3.786
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2013,3.881
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2014,4.02
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2015,4.138
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2016,4.294
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2017,4.425
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2018,4.559
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2019,5.45
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2020,5.945
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2021,5.149
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2022,4.767
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2023,3.498
+KGZ,Kyrgyz Republic,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2024,3.491
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2000,4898362
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2001,4945073
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2002,4990704
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2003,5043308
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2004,5104713
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2005,5162640
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2006,5218373
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2007,5268385
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2008,5318729
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2009,5389643
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2010,5467059
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2011,5546587
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2012,5652076
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2013,5777150
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2014,5905848
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2015,6040036
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2016,6175338
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2017,6306696
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2018,6444079
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2019,6590211
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2020,6726596
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2021,6851224
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2022,6975220
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2023,7099750
+KGZ,Kyrgyz Republic,SP.POP.TOTL,"Population, total",2024,7221868
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2000,
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2001,
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2002,6.43374005428851
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2003,9.38871507024825
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2004,12.1377953734503
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2005,24.4070340378686
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2006,34.4803707889679
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2007,40.6960068537209
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2008,44.1265382636326
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2009,31.4438313512332
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2010,35.8104365109815
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2011,41.7379526470592
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2012,42.2158394555421
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2013,43.7683574907798
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2014,37.1359784024863
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2015,27.306557809196
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2016,26.70605713952
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2017,29.6849721562403
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2018,28.1177144978702
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2019,27.9717718939678
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2020,26.8848943162433
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2021,32.6893794785095
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2022,49.8953124537059
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2023,37.8445781946342
+TJK,Tajikistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2024,47.1531186167275
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2000,
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2001,38.5918894488599
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2002,12.2499847845886
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2003,16.3034912049488
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2004,7.14196508692252
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2005,7.09193244083765
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2006,10.0108651886461
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2007,13.1491247062982
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2008,20.4705219109964
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2009,6.44823481066696
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2010,6.44531440780652
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2011,12.4315490430408
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2012,5.83116601031443
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2013,5.00964645344951
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2014,6.10442763038621
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2015,5.71455949982611
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2016,6.0045808204025
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2017,7.30689945527935
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2018,3.84076910091239
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2019,7.76873621419655
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2020,8.58175621506788
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2021,8.97143251283651
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2022,6.60549856677863
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2023,3.58452570443271
+TJK,Tajikistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2024,3.48421765331839
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2000,86.7521128337158
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2001,68.1410406427958
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2002,62.8092317719906
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2003,63.9307766623262
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2004,58.7453180484166
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2005,54.2419448838565
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2006,58.1562258976776
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2007,45.8592358876636
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2008,34.0147964082001
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2009,24.4709988607994
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2010,14.9390256242133
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2011,16.4476856516722
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2012,17.2772798792139
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2013,11.088143661398
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2014,9.17009118973376
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2015,9.80269842951246
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2016,13.2003292553609
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2017,14.9285396132184
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2018,14.3754784742862
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2019,14.9799392742745
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2020,17.3243145704475
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2021,24.1819298886089
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2022,16.3531240454317
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2023,17.1918374601415
+TJK,Tajikistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2024,11.2126477768242
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2000,8.32432449473859
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2001,9.58083617842951
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2002,10.8000037591665
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2003,10.9999990780572
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2004,10.2999989410117
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2005,6.69999851655409
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2006,7.00000321108996
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2007,7.80000011872161
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2008,7.89999827154939
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2009,3.90000114826496
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2010,6.49999908585235
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2011,7.40000059956709
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2012,7.49999946321525
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2013,7.39999974700379
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2014,6.70000069016253
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2015,6.01930331771186
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2016,6.89999999999999
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2017,7.10000041864309
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2018,7.5999988895536
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,7.40000016310556
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,4.40000111553493
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,9.39999955037523
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,8.00000033846364
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,8.29999921651935
+TJK,Tajikistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,8.39999980983981
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2000,136.925716400723
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2001,168.676285365186
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2002,186.951638285222
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2003,233.58124845289
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2004,305.745158587502
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2005,333.927150941684
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2006,401.018403316427
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2007,516.997210618914
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2008,703.327375898643
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2009,664.795655734657
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2010,737.338883219356
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2011,833.601978202852
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2012,952.452819695469
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2013,1028.19704279396
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2014,1081.54402932039
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2015,956.916310930656
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2016,788.710481734485
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2017,829.45714764957
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2018,834.288404578801
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2019,871.022372934846
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2020,834.311715460625
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2021,896.748053372182
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2022,1052.17949484894
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2023,1178.47990060249
+TJK,Tajikistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2024,1362.02559981695
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2000,4.15
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2001,3.75
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2002,3.95
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2003,3.85
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2004,3.45
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2005,3.45
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2006,3.65
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2007,2.874
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2008,4.942
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2009,7.028
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2010,7.037
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2011,7.04
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2012,7.022
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2013,7.019
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2014,7.024
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2015,7.033
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2016,7.036
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2017,7.035
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2018,7.028
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2019,7.026
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2020,7.576
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2021,7.687
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2022,7.051
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2023,7.037
+TJK,Tajikistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2024,7.041
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2000,6284735
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2001,6407377
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2002,6531669
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2003,6658575
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2004,6790547
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2005,6924720
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2006,7057566
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2007,7194477
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2008,7338403
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2009,7490230
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2010,7652141
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2011,7824785
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2012,8014084
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2013,8216724
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2014,8425552
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2015,8643840
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2016,8865631
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2017,9085946
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2018,9307333
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2019,9529966
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2020,9749310
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2021,9966908
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2022,10182222
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2023,10389799
+TJK,Tajikistan,SP.POP.TOTL,"Population, total",2024,10590927
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2000,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2001,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2002,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2003,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2004,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2005,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2006,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2007,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2008,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2009,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2010,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2011,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2012,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2013,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2014,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2015,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2016,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2017,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2018,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2019,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2020,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2021,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2022,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2023,
+TKM,Turkmenistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2024,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2000,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2001,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2002,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2003,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2004,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2005,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2006,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2007,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2008,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2009,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2010,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2011,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2012,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2013,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2014,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2015,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2016,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2017,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2018,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2019,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2020,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2021,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2022,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2023,
+TKM,Turkmenistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2024,
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2000,55.2364541451273
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2001,41.4921647483012
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2002,35.4111405835544
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2003,32.6066829391465
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2004,29.6938499051748
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2005,30.6869716141313
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2006,35.1161849970785
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2007,36.7777777777778
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2008,57.3741661613099
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2009,47.0830223394838
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2010,52.6355697461235
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2011,70.3698712116666
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2012,69.801042627073
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2013,59.0707460188161
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2014,55.8162630195737
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2015,33.9780175420394
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2016,21.8624382074838
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2017,20.5342779225867
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2018,28.5804543766076
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2019,24.6892177117083
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2020,16.9174857943831
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2021,20.7809265461685
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2022,25.1758780467474
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2023,21.6753202584741
+TKM,Turkmenistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2024,17.5725615007301
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2000,5.46906425232281
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2001,4.34384545203714
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2002,0.257179997445405
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2003,3.2688286670479
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2004,5.00040735874585
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2005,13.0340347988606
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2006,10.9733082952862
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2007,11.0592995865825
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2008,14.7000000144534
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2009,6.10000001746145
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2010,9.20000007329543
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2011,14.7183120474814
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2012,11.0508311776258
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2013,10.1628450365084
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2014,10.3497353947965
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2015,6.45254918531575
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2016,6.22909997062793
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2017,6.45138358820188
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2018,6.20602363832646
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,6.33169567608873
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,5.87065623130427
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,6.15115785574542
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,6.23491365071671
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,6.31879850268643
+TKM,Turkmenistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,6.28235647996578
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2000,633.835487638011
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2001,756.034976276398
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2002,935.540801478466
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2003,1228.94870289404
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2004,1379.23009682692
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2005,1604.01618452312
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2006,1996.59310717308
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2007,2414.96071986964
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2008,3605.50395120549
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2009,3707.97850699617
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2010,4058.53937000739
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2011,5143.61929334647
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2012,6053.8748468749
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2013,6599.64529055481
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2014,7164.14536184006
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2015,5759.497903834
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2016,5238.00827202546
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2017,5125.54920055808
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2018,3911.98557297865
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2019,4365.1152919542
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2020,3935.37749365223
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2021,3713.20113171765
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2022,5198.18947409551
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2023,5298.46421949276
+TKM,Turkmenistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2024,5904.25772576512
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2000,11.73
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2001,10.898
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2002,10.141
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2003,9.289
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2004,8.419
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2005,7.495
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2006,6.601
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2007,5.719
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2008,4.852
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2009,4
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2010,4
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2011,4.003
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2012,3.994
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2013,3.993
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2014,4.005
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2015,4.016
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2016,4.026
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2017,4.035
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2018,4.036
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2019,4.035
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2020,4.489
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2021,4.458
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2022,4.017
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2023,4.007
+TKM,Turkmenistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2024,4.02
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2000,4582677
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2001,4675409
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2002,4769465
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2003,4863865
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2004,4958093
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2005,5052257
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2006,5147105
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2007,5244046
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2008,5345029
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2009,5451592
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2010,5564356
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2011,5683417
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2012,5808546
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2013,5939341
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2014,6075283
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2015,6215770
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2016,6360041
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2017,6507061
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2018,6655524
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2019,6803944
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2020,6949912
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2021,7092043
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2022,7230193
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2023,7364438
+TKM,Turkmenistan,SP.POP.TOTL,"Population, total",2024,7494498
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2000,
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2001,
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2002,
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2003,
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2004,
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2005,7.17193652621924
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2006,8.180185407437
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2007,7.64888686011818
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2008,12.2843587985737
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2009,6.46524882083396
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2010,6.1849406047691
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2011,7.28053739417696
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2012,8.08293447632365
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2013,7.79146904099203
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2014,7.4633453224732
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2015,4.96407569617062
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2016,5.92110016180554
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2017,8.52738330503008
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2018,10.8468668121277
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2019,10.6560273899877
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2020,8.92657013440021
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2021,10.2692814331192
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2022,14.7156459555895
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2023,11.9440881759316
+UZB,Uzbekistan,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",2024,12.3801320304833
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2000,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2001,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2002,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2003,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2004,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2005,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2006,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2007,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2008,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2009,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2010,
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2011,13.7797446476602
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2012,13.2088026688373
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2013,11.8414333622048
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2014,9.28309356162695
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2015,8.75188196737507
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2016,8.13088669523599
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2017,13.8757425441635
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2018,17.5241796514054
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2019,14.5257359560686
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2020,12.8677297362606
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2021,10.8492397508122
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2022,11.4466436998835
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2023,9.95659071258017
+UZB,Uzbekistan,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2024,9.62825465956681
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2000,24.662704263423
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2001,29.6751060849085
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2002,30.9204450887224
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2003,38.2375863470134
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2004,41.7898866324117
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2005,37.8090294786289
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2006,36.5136876387581
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2007,39.6709294075913
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2008,41.1685228048386
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2009,34.6626309351177
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2010,21.7680789626616
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2011,21.1478554465276
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2012,17.2861528949717
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2013,16.5044760004965
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2014,14.2075552267483
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2015,12.1686118958461
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2016,10.8545298046196
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2017,15.4047818056211
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2018,20.2279258139753
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2019,21.2705584214745
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2020,18.1422011669485
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2021,17.7840565615409
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2022,19.5587046616243
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2023,20.5158985609031
+UZB,Uzbekistan,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2024,18.8723319654195
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2000,3.83500000009032
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2001,4.16383825002407
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2002,3.97348819215884
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2003,4.23262738167318
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2004,7.44900060563687
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2005,6.95000719553383
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2006,7.45141847636388
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2007,9.47300530531234
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2008,9.02916101791735
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2009,8.05093332732805
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2010,7.5972191324156
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2011,8.12792841057679
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2012,7.3567948192389
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2013,7.92177499244697
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2014,7.71373227137239
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2015,7.94475595301006
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2016,6.71106062553351
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2017,23.5931559328408
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2018,5.51359484821894
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,7.00837344830454
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,1.76108207565282
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,8.39216507543917
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,6.39972104541617
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,6.42093912361554
+UZB,Uzbekistan,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,6.68982744965601
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2000,555.149231099186
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2001,454.415812256778
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2002,381.409296889283
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2003,394.164028897235
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2004,462.171492867885
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2005,542.835808692209
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2006,649.118167003925
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2007,824.028192334768
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2008,1074.72928796701
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2009,1205.7993547038
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2010,1956.782203169
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2011,2338.55537649266
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2012,2573.95518427398
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2013,2781.38949763774
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2014,3021.00377627765
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2015,3172.89942955279
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2016,3128.42301241246
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2017,2627.81042544132
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2018,2167.04925123149
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2019,2432.91106661983
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2020,2389.7233359413
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2021,2705.97142466735
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2022,3067.58822783851
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2023,3427.49812051872
+UZB,Uzbekistan,NY.GDP.PCAP.CD,GDP per capita (current US$),2024,3813.99066831713
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2000,12.301
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2001,11.279
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2002,10.256
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2003,9.22
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2004,8.152
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2005,7.092
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2006,6.035
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2007,4.99
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2008,4.89
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2009,5.04
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2010,5.36
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2011,4.96
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2012,4.87
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2013,4.86
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2014,5.09
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2015,5.15
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2016,5.16
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2017,5.83
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2018,5.392
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2019,4.936
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2020,5.293
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2021,5.364
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2022,4.456
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2023,4.434
+UZB,Uzbekistan,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2024,4.439
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2000,24787054
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2001,25090283
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2002,25399980
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2003,25711259
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2004,26029350
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2005,26356975
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2006,26699043
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2007,27076008
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2008,27494774
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2009,27939328
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2010,28385506
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2011,28823196
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2012,29261903
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2013,29724065
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2014,30222994
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2015,30749346
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2016,31284568
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2017,31819178
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2018,32373490
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2019,32964701
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2020,33586372
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2021,34243696
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2022,34938955
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2023,35652307
+UZB,Uzbekistan,SP.POP.TOTL,"Population, total",2024,36361859
