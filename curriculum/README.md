@@ -1,6 +1,6 @@
 # Curriculum: Python for Open Economic Data
 
-A free two-day beginner Python workshop for 30 university students in Tashkent (22–23 May 2027, dates to be confirmed).
+A free two-day beginner Python workshop for 30 university students in Tashkent (15–16 May 2027, dates to be confirmed).
 Students clean real World Bank data for Uzbekistan and its Central Asian neighbours with pandas and turn it into charts with Matplotlib.
 No programming experience is needed.
 
